@@ -1,0 +1,6 @@
+@Dottor14FirstWeb.WebApi_HostAddress = http://localhost:5054
+
+GET {{Dottor14FirstWeb.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

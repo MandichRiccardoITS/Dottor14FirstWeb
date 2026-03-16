@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Dottor14FirstWeb.ConsoleApp/Dottor14FirstWeb.ConsoleApp.csproj" />
+  <Project Path="Dottor14FirstWeb.Models/Dottor14FirstWeb.Models.csproj" />
+  <Project Path="Dottor14FirstWeb.WebApi/Dottor14FirstWeb.WebApi.csproj" />
+</Solution>
